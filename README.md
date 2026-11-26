@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hello, I'm Salah 👋
 
-<!--
-**salaheddineteta/salaheddineteta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Artificial Intelligence
 
-Here are some ideas to get you started:
+I'm interested in understanding how software works
+and building systems from the ground up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- C / C++ Programming
+- Data Structures & Algorithms
+- Problem Solving
+- Computer Science Fundamentals
+
+## Areas of Interest
+
+- Software Engineering
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Intelligent Systems
+
+## My Learning Philosophy
+
+I believe in understanding concepts before using tools.
+I learn by building, experimenting, testing, and documenting.
+
+## Current Journey
+
+Building a strong foundation in Computer Science
+before advancing into Artificial Intelligence.
